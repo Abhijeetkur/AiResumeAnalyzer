@@ -1,0 +1,13 @@
+streamlit
+google-genai
+PyPDF2
+python-dotenv
+langchain
+langchain-google-genai
+langchain-community
+faiss-cpu
+langchain-text-splitters
+langchain-classic
+fastapi
+uvicorn
+python-multipart

@@ -1,0 +1,22 @@
+# Environments
+venv/
+.env
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+
+# Build outputs
+dist/
+build/
+
+# IDEs
+.vscode/
+.idea/
+.env
+
+# User data
+*.pdf
+# Mac
+.DS_Store
